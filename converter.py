@@ -7,6 +7,8 @@ def convert(value, unit):
     unit = unit.upper()
     if unit == "F":
         return value * 9 / 5 + 32
+    if unit == "R":
+        return (value + 273.15) * 9 / 5
     raise ValueError(f"Unsupported unit: {unit}")
 
 
