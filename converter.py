@@ -7,13 +7,10 @@ def convert(value, unit):
     unit = unit.upper()
     if unit == "F":
         return value * 9 / 5 + 32
-<<<<<<< HEAD
     if unit == "K":
         return value + 273.15
-=======
     if unit == "R":
         return (value + 273.15) * 9 / 5
->>>>>>> feature/rankine
     raise ValueError(f"Unsupported unit: {unit}")
 
 
