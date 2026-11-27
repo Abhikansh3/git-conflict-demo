@@ -2,7 +2,7 @@
 
 A small command-line tool that converts Celsius to other units.
 
-Supported units: F (Fahrenheit)
+Supported units: F (Fahrenheit), K (Kelvin)
 
 ## Usage
 
